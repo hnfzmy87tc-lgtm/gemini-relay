@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: gemini-relay
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node relay-proxy.mjs
+    healthCheckPath: /
+    envVars:
+      - key: PROXY_TOKEN
+        sync: false
+      - key: NODE_VERSION
+        value: "22"

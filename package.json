@@ -1,0 +1,13 @@
+{
+  "name": "gemini-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Google API relay (Vertex / Gemini passthrough)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node relay-proxy.mjs"
+  }
+}
